@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+*.pkl
+*.db
+data/raw/csv/
+mlruns/
+.vercel
+.DS_Store
